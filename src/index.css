@@ -1,0 +1,293 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:black;
+    color:white;
+    font-family:Georgia, serif;
+}
+
+#container{
+    width:100%;
+    margin:auto;
+}
+
+/* HERO SECTION */
+
+#hero{
+    margin:20px auto;
+
+    min-height:300px;
+
+    border:1px solid white;
+    border-radius:12px;
+
+    background-image:url("Assests/stardustr.jpg");
+    background-size:cover;
+    background-position:center;
+
+    overflow:hidden;
+}
+
+.overlay{
+    min-height:300px;
+
+    padding:25px;
+
+    background:rgba(0,0,0,0.45);
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+}
+
+.TOP1,
+.TOP2{
+    padding:12px 20px;
+
+    border:none;
+    border-radius:15px;
+
+    font-size:1.1rem;
+    font-weight:bold;
+
+    background:#d5eeff;
+    cursor:pointer;
+}
+
+.TOP1,
+.TOP2{
+    padding:12px 20px;
+    border:none;
+    border-radius:15px;
+
+    font-size:1.1rem;
+    font-weight:bold;
+
+    background:#d5eeff;
+
+    cursor:pointer;
+
+    transition:all 0.3s ease;
+}
+
+.TOP1:hover,
+.TOP2:hover{
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 0 10px #ffffff,
+    0 0 20px #87cefa,
+    0 0 40px #87cefa;
+
+    text-shadow:
+    0 0 5px white,
+    0 0 10px white;
+}
+
+.TOP1,
+.TOP2{
+    text-decoration:none;
+    color:black;
+
+    padding:12px 20px;
+    border-radius:15px;
+
+    background:#d5eeff;
+
+    font-size:1.1rem;
+    font-weight:bold;
+}
+
+#Heading{
+    height:220px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    font-size:3rem;
+
+    color:gold;
+
+    text-shadow:
+    2px 2px 0 black,
+    4px 4px 10px black,
+    0 0 20px black;
+}
+
+/* CARD */
+
+.card{
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+
+    margin-top:20px;
+    padding:15px;
+
+    border:1px solid white;
+    border-radius:12px;
+}
+
+/* IMAGE */
+.character-img{
+    width:350px;
+    flex-shrink:0;
+
+    border:1px solid white;
+    border-radius:10px;
+
+    overflow:hidden;
+}
+
+.character-img img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.character-content{
+    flex:1;
+
+    position:relative;
+    overflow:hidden;
+
+    padding:30px;
+    border-radius:10px;
+}
+
+.character-content::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background-size:cover;
+    background-position:center;
+
+    filter:blur;
+    transform:scale(1.15);
+
+    z-index:-2;
+}
+
+.character-content::after{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:rgba(0,0,0,0.82);
+
+    z-index:-1;
+}
+
+.jotaro-bg::before{
+    background-image:url("Assests/starplat.jpg");
+}
+
+.kira-bg::before{
+    background-image:url("Assests/killaaa quqewene.webp");
+}
+
+.diego-bg::before{
+    background-image:url("Assests/sacryymonstasa.webp");
+}
+
+.johnny-bg::before{
+    background-image:url("Assests/tusk.jpg");
+}
+
+.joseph-bg::before{
+    background-image:url("Assests/hermit.jpg");
+}
+
+.gyro-bg::before{
+    background-image:url("Assests/ballbreak.jpg");
+}
+
+.jolyne-bg::before{
+    background-image:url("Assests/stone\ free.jpg");
+}
+
+.dio-bg::before{
+    background-image:url("Assests/dio.jpg");
+}
+
+.fun-bg::before{
+    background-image:url("Assests/d4c.jpg");
+}
+
+.bb-bg::before{
+    background-image:url("Assests/sf.jpg");
+}
+
+
+.character-link{
+    color:gold;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.character-link:hover{
+    text-shadow:
+    0 0 5px gold,
+    0 0 10px gold,
+    0 0 20px gold,
+    0 0 40px gold;
+}
+
+#creator{
+    margin-top:40px;
+
+    padding:40px 20px;
+
+    text-align:center;
+
+    border-top:1px solid white;
+
+    background:linear-gradient(
+        to bottom,
+        #000,
+        #111
+    );
+}
+
+#creator h2{
+    color:gold;
+
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 5px gold,
+    0 0 15px gold;
+}
+
+#creator p{
+    font-size:1.1rem;
+
+    margin-bottom:10px;
+
+    color:#ddd;
+}
+
+.creator-tag{
+    margin-top:20px;
+
+    font-weight:bold;
+
+    font-size:1.3rem;
+}
+
+.creator-tag span{
+    color:gold;
+
+    text-shadow:
+    0 0 5px gold,
+    0 0 15px gold;
+}
